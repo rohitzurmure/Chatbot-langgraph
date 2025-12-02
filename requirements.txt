@@ -1,0 +1,11 @@
+google.generativeai
+fastapi
+uvicorn
+streamlit
+langgraph
+langchain-google-genai
+langchain-core
+python-dotenv
+pydantic
+requests
+typing-extensions
